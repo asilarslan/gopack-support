@@ -1,0 +1,138 @@
+:root {
+  color-scheme: light;
+  --ink: #111827;
+  --muted: #6b7280;
+  --line: #e5edf2;
+  --panel: rgba(255,255,255,.86);
+  --aqua: #19b9eb;
+  --lime: #a7f32f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: linear-gradient(140deg, #f7fbff 0%, #dff7ff 54%, #e9ecff 100%);
+}
+
+a {
+  color: #0b6fae;
+  font-weight: 800;
+}
+
+.shell {
+  width: min(920px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 56px 0;
+}
+
+.hero {
+  padding: 44px;
+  border: 1px solid rgba(255,255,255,.75);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: 0 24px 60px rgba(17,24,39,.10);
+}
+
+.mark {
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--aqua), #20e0cc);
+  color: white;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.eyebrow,
+.muted {
+  color: var(--muted);
+  font-weight: 800;
+}
+
+h1 {
+  margin: 18px 0 12px;
+  font-size: clamp(40px, 8vw, 76px);
+  line-height: .96;
+  letter-spacing: 0;
+}
+
+h2 {
+  margin: 0 0 10px;
+  font-size: 24px;
+}
+
+.lede {
+  max-width: 700px;
+  color: var(--muted);
+  font-size: 21px;
+  line-height: 1.45;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.links a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 0 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--ink);
+  background: #eef7fb;
+}
+
+.panel,
+.legal section {
+  margin-top: 18px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(255,255,255,.78);
+}
+
+.panel ul {
+  padding-left: 22px;
+}
+
+.legal {
+  max-width: 780px;
+}
+
+.back {
+  text-decoration: none;
+}
+
+li {
+  margin: 8px 0;
+}
+
+@media (max-width: 640px) {
+  .shell {
+    width: min(100% - 24px, 920px);
+    padding: 28px 0;
+  }
+
+  .hero,
+  .panel,
+  .legal section {
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  .lede {
+    font-size: 18px;
+  }
+}
